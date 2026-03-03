@@ -1,0 +1,406 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    background: #f8f5f2;
+    padding: 20px;
+}
+.products-grid {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+    cursor: pointer;
+    width:508px ;
+    height:704.67px ;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Слайдер swiper */
+.product-card__slider {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/3;
+    background: #f0eae3;
+}
+.swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.product-card__description-overlay {
+    position: absolute;
+    top: 81%;
+    left: 0px;
+    width: 100%;
+    height: 19%;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: flex-end;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s, visibility 0.2s;
+    z-index: 5;
+    pointer-events: none;
+}
+.product-card:hover .product-card__description-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+.product-card__description-text {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin: 0;
+    width: 100%;
+}
+
+/* навигации  */
+.product-card__nav-prev,
+.product-card__nav-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    z-index: 10;
+    cursor: pointer;
+    color: #333;
+}
+.product-card__nav-prev:after,
+.product-card__nav-next:after {
+    font-size: 18px;
+}
+.product-card__nav-prev:hover,
+.product-card__nav-next:hover {
+    background: #fff;
+}
+.product-card__nav-prev {
+    left: 10px;
+}
+.product-card__nav-next {
+    right: 10px;
+}
+.text1 {
+    size: 14px;
+    color: #656565;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* пагинация */
+.product-card__pagination-stripes {
+   display: flex;
+    gap: 5px;
+    margin-top: 9px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.product-card__pagination-stripe {
+    width: 73px;
+    height: 2px;
+    background-color: #ddd;
+    border-radius: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+}
+.product-card__pagination-stripe.active {
+    background-color: #FF5C00;
+}
+.product-card__pagination-stripe:hover {
+    background-color: #aaa;
+}
+
+/* кнопка зум */
+.product-card__zoom-arrow {
+       position: absolute;
+    width: 31px;
+    height: 31px;
+    border: none;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    z-index: 25;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.product-card__zoom-arrow:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: scale(1.05);
+}
+.product-card__zoom-arrow svg {
+    width: 31px;
+    height: 31px;
+    stroke: #333;
+    stroke-width: 2;
+    fill: none;
+}
+.product-card__zoom-arrow--top-right {
+    top: 12px;
+    right: 12px;
+}
+.product-card__zoom-arrow--bottom-left {
+    bottom: 12px;
+    left: 12px;
+}
+
+/* Контентная часть */
+.product-card__content {
+    padding: 16px 16px 20px;
+    margin: 0 20px;
+}
+.product-card__article {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-bottom: 8px;
+}
+.product-card__title {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #2c3e50;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 3em;
+}
+.product-card__modifications {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+
+.product-card__modification {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ecf0f1;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #2c3e50;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.product-card__modification:hover {
+    background: #d5dbdb;
+}
+.product-card__modification--active {
+    background: #32312F;
+    border-color: #32312F;
+    color: white;
+}
+.product-card__modification-check {
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.product-card__modification--active .product-card__modification-check {
+    display: inline-flex;
+}
+.product-card__modification-check svg {
+    width: 14px;
+    height: 14px;
+    stroke: #32312F;
+    stroke-width: 3;
+    fill: none;
+    margin-top: 2px;
+    color: #32312F;
+}
+
+/* Цены */
+.product-card__price-block {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+.product-card__price-main {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #32312F;
+    line-height: 1.2;
+}
+.product-card__price-meter {
+    font-size: 0.85rem;
+    color: #7f8c8d;
+}
+.product-card__buy-btn {
+    background: #FF5C00;
+    width: 224px;
+    height: 56px;
+    border: none;
+    border-radius: 14px;
+    padding: 17px 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s, opacity 0.2s;
+    flex-shrink: 0;
+}
+
+
+.product-card__actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-direction: column;
+}
+hr {
+    width: 100%;
+    border: none;
+    border-top: 2px solid #E6E6E6;
+}
+.blocFinish {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* Кнопка лайка */
+.product-card__like {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.9);
+    border: none;
+    border-radius: 30px;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.product-card__like:hover {
+    background: #fff;
+    transform: scale(1.05);
+}
+.product-card__like svg {
+    width: 20px;
+    height: 20px;
+    stroke: #32312F;
+    stroke-width: 2;
+    fill: none;
+}
+.product-card__like-count {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #32312F;
+}
+
+/* Ссылка "Рассчитать стоимость" */
+.product-card__calc-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    padding: 9px 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #b28b6f;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    white-space: nowrap;
+}
+
+.product-card__calc-arrow {
+    width: 16px;
+    height: 16px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+}
+
+
+@media (min-width: 768px) {
+    .product-card__buy-btn {
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.2s, visibility 0.2s;
+    }
+    .product-card:hover .product-card__buy-btn {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+    .product-card__nav-prev,
+    .product-card__nav-next {
+        display: none;
+    }
+    .product-card__buy-btn {
+        opacity: 1;
+        visibility: visible;
+    }
+    .product-card__description-overlay {
+        display: none;
+    }
+    .product-card__pagination-stripes {
+        margin-top: 8px;
+        gap: 5px;
+        justify-content: center;
+    }
+    .product-card__title {
+        font-size: 1.2rem;
+    }
+    .product-card__price-main {
+        font-size: 1.8rem;
+    }
+    .blocFinish {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .product-card__like,
+    .product-card__calc-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

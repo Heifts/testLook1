@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Листинг кухонь</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="products-grid">
+    <!-- Карточка 1 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация  -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Контент карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!-- Карточка 2 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация  -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Контент карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" со стрелкой -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Карточка 3 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Карточка 4 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация  -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Контент карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Карточка 5 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Контент карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Карточка 6 -->
+    <div class="product-card" data-href="/card">
+        <div class="product-card__slider swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="/img/photo1.png" alt="Кухня 1"></div>
+                <div class="swiper-slide"><img src="/img/photo2.png" alt="Кухня 2"></div>
+                <div class="swiper-slide"><img src="/img/photo3.png" alt="Кухня 3"></div>
+                <div class="swiper-slide"><img src="/img/photo4.png" alt="Кухня 4"></div>
+                <div class="swiper-slide"><img src="/img/photo5.png" alt="Кухня 5"></div>
+                <div class="swiper-slide"><img src="/img/photo6.png" alt="Кухня 6"></div>
+            </div>
+            <div class="product-card__nav-prev swiper-button-prev"></div>
+            <div class="product-card__nav-next swiper-button-next"></div>
+            <div class="product-card__description-overlay">
+                <p class="product-card__description-text">Описание товара</p>
+            </div>
+        </div>
+
+        <!-- Пагинация полосками -->
+        <div class="product-card__pagination-stripes"></div>
+
+        <!-- Кнопка-стрелки для увеличения -->
+        <button class="product-card__zoom-arrow product-card__zoom-arrow--top-right" type="button">
+            <svg><use xlink:href="sprite.svg#icon-zoom"></use></svg>
+        </button>
+
+        <!-- Контент карточки -->
+        <div class="product-card__content">
+            <div class="product-card__article">Артикул — 4607</div>
+            <h3 class="product-card__title">Угловая бежевая кухня на заказ с матовыми фасадами в современном стиле с островом и барной стойкой</h3>
+            <div class="text1">Варианты материалов</div>
+            <div class="product-card__modifications">
+                <button class="product-card__modification product-card__modification--active">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    ПВХ
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Эмаль
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Пластик
+                </button>
+                <button class="product-card__modification">
+                    <span class="product-card__modification-check"><svg><use xlink:href="sprite.svg#icon-check"></use></svg></span>
+                    Массив
+                </button>
+            </div>
+            <div class="product-card__price-block">
+                <div>
+                    <div class="product-card__price-main">от 515 700 ₽</div>
+                    <div class="product-card__price-meter">Погонный метр от — 30 000 ₽</div>
+                </div>
+                <button class="product-card__buy-btn">Заказать</button>
+            </div>
+            <div class="product-card__actions">
+                <hr>
+                <div class="blocFinish">
+                    <!-- Кнопка лайка со счётчиком -->
+                    <button class="product-card__like" type="button" data-liked="false" data-count="57">
+                        <svg><use xlink:href="sprite.svg#icon-heart"></use></svg>
+                        <span class="product-card__like-count">57</span>
+                    </button>
+                    <!-- Ссылка "Рассчитать стоимость" -->
+                    <a href="/calc" target="_blank" class="product-card__calc-btn">
+                        Рассчитать стоимость
+                        <svg class="product-card__calc-arrow"><use xlink:href="sprite.svg#icon-arrow-right"></use></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+  
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
